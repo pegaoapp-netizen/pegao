@@ -66,7 +66,8 @@
   <div class="heart">🧡</div>
   <h1 id="title">Página no encontrada</h1>
   <p id="msg">La dirección que buscas no existe o cambió. Pero el amor sí está aquí cerca. 😄</p>
-  <a class="btn" id="homeBtn" href="/">Volver al inicio</a>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.pegao.app.miami">Descargar en Google Play</a>
+  <p><a id="homeBtn" href="/" style="color:inherit">Volver al inicio</a></p>
 </main>
 <footer>© 2026 Pega'o · Hecho con 🧡 en Miami</footer>
 <script>
@@ -77,7 +78,7 @@
     if (path.indexOf('/perfil/') !== -1 || path.indexOf('/profile/') !== -1) {
       document.getElementById('title').textContent = '🔗 Este perfil aún no está disponible';
       document.getElementById('msg').textContent =
-        'Los perfiles compartidos de Pega\'o se abrirán directo en la app. El lanzamiento está cerca — vuelve pronto. 🧡';
+        'Los perfiles de Pega\'o se ven dentro de la app. Ya puedes descargarla para Android. 🧡';
     }
     // Enlace al inicio: funciona en pegaousa.com y en github.io/pegao/
     var home = window.location.origin + '/';

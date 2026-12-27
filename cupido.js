@@ -1,9 +1,14 @@
 (function () {
   var WA = "https://wa.me/13055824136?text=" + encodeURIComponent(
-    "Hola, vi Pega'o en pegaousa.com y quiero ser Fundador."
+    "Hola, vi Pega'o en pegaousa.com y tengo una pregunta."
   );
 
   var KB = [
+    {
+      q: /iphone|android|app store|google play|play store|descarg|download|instal/i,
+      es: "Ya está en Google Play para Android: https://play.google.com/store/apps/details?id=com.pegao.app.miami En iPhone todavía no está disponible.",
+      en: "It's on Google Play for Android: https://play.google.com/store/apps/details?id=com.pegao.app.miami It's not available on iPhone yet."
+    },
     {
       q: /edad|18|menor|años|years|old enough|underage/i,
       es: "Pega'o es solo para mayores de 18. Si no tienes 18, no puedes crear cuenta.",
@@ -11,8 +16,8 @@
     },
     {
       q: /fund|premium|gratis|free|500|lanzamiento|launch|vip/i,
-      es: "Los primeros 500 con perfil completo y verificado en tu ciudad llevan Premium de por vida e insignia de Fundador. Apúntate arriba en «Quiero ser Fundador».",
-      en: "The first 500 with a complete, verified profile in your city get lifetime Premium and a Founder badge. Sign up above in “I want to be a Founder”."
+      es: "Los primeros 500 verificados de tu ciudad son Fundadores: del 1 al 100, Premium de por vida; del 101 al 300, 6 meses; del 301 al 500, 3 meses. Descarga la app en Google Play, completa tu perfil y verifícate: el puesto se da por orden de llegada.",
+      en: "The first 500 verified people in your city are Founders: 1-100 get lifetime Premium, 101-300 get 6 months, 301-500 get 3 months. Get the app on Google Play, complete your profile and get verified: spots are first come, first served."
     },
     {
       q: /cómo|como funciona|swipe|match|chat|like|nope|how (do|does)|work/i,
@@ -26,8 +31,8 @@
     },
     {
       q: /verific|selfie|seguro|safety|fake|falso|identidad/i,
-      es: "Habrá verificación con selfie. Tú bloqueas y reportas. Los perfiles del prototipo ahora son de demostración.",
-      en: "Selfie verification is coming. You can block and report. Current prototype profiles are demo data."
+      es: "Puedes verificar tu perfil con la cámara, y bloquear o reportar a quien quieras desde la app.",
+      en: "You can verify your profile with your camera, and block or report anyone from the app."
     },
     {
       q: /privacidad|datos|borrar|delete|privacy|firebase/i,
@@ -35,14 +40,9 @@
       en: "We don't sell your data. You can delete your account from your profile. Privacy: privacidad@pegaousa.com"
     },
     {
-      q: /iphone|android|app store|play|descarg|download/i,
-      es: "La app está en camino. Déjanos tu WhatsApp en Fundadores y te avisamos el día del lanzamiento.",
-      en: "The app is on the way. Leave your WhatsApp in Founders and we'll ping you at launch."
-    },
-    {
       q: /super like|boost|passport/i,
-      es: "Super Likes y Boost están diseñados en la interfaz; la promoción real del perfil aún se está conectando.",
-      en: "Super Likes and Boost exist in the UI; real profile promotion is still being wired up."
+      es: "Tienes hasta 5 Super Likes gratis, que se recargan. Pega'o Passport llegará más adelante.",
+      en: "You get up to 5 free Super Likes, and they refill. Pega'o Passport will come later."
     },
     {
       q: /hielo|opener|mensaje|message|convers|idea|piropo|hello|hi /i,
@@ -51,8 +51,8 @@
     },
     {
       q: /precio|cost|pag|card|tarjeta|plan/i,
-      es: "Fundador: Premium gratis de por vida si entras en los primeros 500 verificados. El resto de planes se anuncian en el lanzamiento.",
-      en: "Founders get lifetime Premium if they're in the first 500 verified. Other plans drop at launch."
+      es: "Descargar Pega'o es gratis. Los Fundadores tienen además Premium gratis según su puesto.",
+      en: "Pega'o is free to download. Founders also get free Premium depending on their spot."
     }
   ];
 
@@ -71,8 +71,8 @@
       if (KB[i].q.test(s)) return KB[i][lang()];
     }
     return t(
-      "Soy Cupido, el asistente de Pega'o. Pregúntame por Fundadores, cómo funciona, privacidad o un opener. Si quieres plaza ya: " + WA,
-      "I'm Cupid, Pega'o's assistant. Ask about Founders, how it works, privacy, or an opener. To grab a spot: " + WA
+      "Soy Cupido, el asistente de Pega'o. Pregúntame por Fundadores, cómo funciona, privacidad o un opener. Si necesitas ayuda, escríbenos: " + WA,
+      "I'm Cupid, Pega'o's assistant. Ask about Founders, how it works, privacy, or an opener. Need help? Message us: " + WA
     );
   }
 
