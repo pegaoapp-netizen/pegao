@@ -16,8 +16,8 @@
     },
     {
       q: /fund|premium|gratis|free|500|lanzamiento|launch|vip/i,
-      es: "Los primeros 500 verificados de tu ciudad son Fundadores: del 1 al 100, Premium de por vida; del 101 al 300, 6 meses; del 301 al 500, 3 meses. Descarga la app en Google Play, completa tu perfil y verifícate: el puesto se da por orden de llegada.",
-      en: "The first 500 verified people in your city are Founders: 1-100 get lifetime Premium, 101-300 get 6 months, 301-500 get 3 months. Get the app on Google Play, complete your profile and get verified: spots are first come, first served."
+      es: "Los primeros 500 verificados son Fundadores, contando todas las ciudades: del 1 al 100, Premium de por vida; del 101 al 300, 6 meses; del 301 al 500, 3 meses. Descarga la app en Google Play, completa tu perfil y verifícate: el puesto se da por orden de llegada.",
+      en: "The first 500 verified people are Founders, across all cities: 1-100 get lifetime Premium, 101-300 get 6 months, 301-500 get 3 months. Get the app on Google Play, complete your profile and get verified: spots are first come, first served."
     },
     {
       q: /cómo|como funciona|swipe|match|chat|like|nope|how (do|does)|work/i,
